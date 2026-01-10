@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neoarforex.github.io/sitemap.xml

@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- SEO Meta Tags -->
+<meta name="description" content="Neoar Forex - Professional Forex Trading Signals & Education for Kenyan traders">
+<meta name="keywords" content="forex trading Kenya, forex signals, trading education, Nairobi forex, Mombasa trading">
+<meta name="author" content="Neoar Forex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="Neoar Forex | Professional Trading Signals">
+<meta property="og:description" content="Professional Forex trading signals backed by institutional-grade analysis for Kenyan traders">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/images/logo.png">
+<meta property="og:url" content="https://YOUR-USERNAME.github.io">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- For Kenyan audience -->
+<meta name="geo.region" content="KE">
+<meta name="geo.placename" content="Kenya">
+<meta name="geo.position" content="-1.286389;36.817223">
+<meta name="ICBM" content="-1.286389, 36.817223">
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NerAr Forex Signals | Premium Trading Alerts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="signals.css">
+</head>
+<body>
+
+    <!-- Floating Home Button -->
+<a href="home.html" class="floating-home-btn" title="Go to Home">
+    <i class="fas fa-home"></i>
+    <span class="btn-tooltip">Home</span>
+</a>
+
+    <div class="container">
+        <header>
+            <h1 class="logo">NerAr Forex</h1>
+            <p class="tagline">Professional Forex Trade Alerts • Real-Time Updates • Expert Analysis</p>
+            
+            <div class="nav">
+                <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+                <a href="#signals"><i class="fas fa-chart-line"></i> Signals</a>
+                <a href="#payment"><i class="fas fa-credit-card"></i> Payment</a>
+                <a href="#contact"><i class="fas fa-phone"></i> Contact</a>
+            </div>
+        </header>
+
+        <div class="hero">
+            <h2>Premium Forex Trading Signals</h2>
+            <p>Join thousands of successful traders using our proven signal system. Get precise entry, stop-loss, and take-profit levels delivered in real-time.</p>
+            <button class="cta-btn" onclick="scrollToSignals()">View Signal Plans <i class="fas fa-arrow-down"></i></button>
+        </div>
+
+        <main id="signals">
+            <h2 class="section-title">Choose Your Plan</h2>
+            <p class="section-subtitle">Select the tier that matches your trading style and goals</p>
+            
+            <div class="plans-container">
+                <!-- Tier 1 -->
+                <div class="vipplan" id="tier1">
+                    <div class="plan-badge">Weekly</div>
+                    <h2>Tier 1: The Scout</h2>
+                    <h3>Weekly Pass</h3>
+                    
+                    <hr>
+                    
+                    <div class="price-tag">
+                        <strong>$15</strong>
+                        <span class="period">per week</span>
+                    </div>
+                    
+                    <p class="plan-desc"><em>7-day access • Low-commitment trial</em></p>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-check-circle"></i> What's Included:</h4>
+                    <ul>
+                        <li>3-5 high-conviction signals per week</li>
+                        <li>Focus on major currency pairs</li>
+                        <li>Basic signal details: Entry, SL, TP</li>
+                        <li>Access to Telegram signal channel</li>
+                    </ul>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-star"></i> Advantage:</h4>
+                    <p><strong>Low Risk & Flexibility:</strong> Perfect for beginners to test our signals.</p>
+                    <p><strong>Prove the Value:</strong> Verify our win rate with real-time alerts.</p>
+                    
+                    <hr>
+                    
+                    <div class="action">
+                        <button class="subscribe-btn" onclick="showPaymentModal('tier1', 15, 'Weekly Pass')">Subscribe Now</button>
+                    </div>
+                </div>
+
+                <!-- Tier 2 -->
+                <div class="vipplan featured" id="tier2">
+                    <div class="plan-badge popular">Most Popular</div>
+                    <h2>Tier 2: The Strategist</h2>
+                    <h3>Bi-Weekly Plan</h3>
+                    
+                    <hr>
+                    
+                    <div class="price-tag">
+                        <strong>$25</strong>
+                        <span class="period">for 2 weeks</span>
+                        <div class="savings">Save 17%</div>
+                    </div>
+                    
+                    <p class="plan-desc"><em>14-day access • Best value for active traders</em></p>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-check-circle"></i> What's Included:</h4>
+                    <ul>
+                        <li><strong>Everything in Tier 1, PLUS:</strong></li>
+                        <li>5-8 signals per week</li>
+                        <li>Minors & commodities coverage</li>
+                        <li><strong>Detailed trade rationale</strong></li>
+                        <li><strong>Priority Support</strong></li>
+                    </ul>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-star"></i> Advantage:</h4>
+                    <p><strong>Optimal Value:</strong> Best cost-per-signal value.</p>
+                    <p><strong>Deeper Insight:</strong> Understand the "why" behind trades.</p>
+                    
+                    <hr>
+                    
+                    <div class="action">
+                        <button class="subscribe-btn featured" onclick="showPaymentModal('tier2', 25, 'Bi-Weekly Plan')">Get Best Value</button>
+                    </div>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="vipplan" id="tier3">
+                    <div class="plan-badge premium">Premium</div>
+                    <h2>Tier 3: The Commander</h2>
+                    <h3>Monthly Mastery</h3>
+                    
+                    <hr>
+                    
+                    <div class="price-tag">
+                        <strong>$40</strong>
+                        <span class="period">per month</span>
+                        <div class="savings">Save 33%</div>
+                    </div>
+                    
+                    <p class="plan-desc"><em>30-day access • Ultimate package</em></p>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-check-circle"></i> What's Included:</h4>
+                    <ul>
+                        <li><strong>Everything in Tier 2, PLUS:</strong></li>
+                        <li>8-12+ signals per week</li>
+                        <li><strong>Full market coverage</strong></li>
+                        <li><strong>Weekly Market Report</strong></li>
+                        <li><strong>Risk Management Guide</strong></li>
+                        <li><strong>Monthly Recap & Analysis</strong></li>
+                    </ul>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-star"></i> Advantage:</h4>
+                    <p><strong>Maximum Savings:</strong> Lowest recurring cost.</p>
+                    <p><strong>Strategic Depth:</strong> Become a strategic trader.</p>
+                    
+                    <hr>
+                    
+                    <div class="action">
+                        <button class="subscribe-btn" onclick="showPaymentModal('tier3', 40, 'Monthly Mastery')">Go Premium</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <section class="payment-info" id="payment">
+            <h2 class="section-title">Payment Information</h2>
+            <div class="payment-card">
+                <h3><i class="fas fa-info-circle"></i> Important Notes:</h3>
+                <ul>
+                    <li>All payments are in USDT (ERC-20 Network)</li>
+                    <li>Send exact amount for your selected tier</li>
+                    <li>After payment, send screenshot to our Telegram</li>
+                    <li>Access granted within 1-6 hours after verification</li>
+                </ul>
+                
+                <div class="wallet-info">
+                    <h3><i class="fas fa-wallet"></i> Our Ethereum Wallet:</h3>
+                    <div class="wallet-address" id="walletAddress">
+                        0x28f707ddcae2b3bb6bdb7a3c3791c5cae8b9e8cb
+                        <button class="copy-btn" onclick="copyWalletAddress()">
+                            <i class="far fa-copy"></i> Copy
+                        </button>
+                    </div>
+                    <p class="network-note">ERC-20 Network Only (Ethereum)</p>
+                </div>
+                
+                <div class="telegram-contact">
+                    <h3><i class="fab fa-telegram"></i> Telegram Contact:</h3>
+                    <p>After payment, send your payment screenshot to:</p>
+                    <a href="https://t.me/mistyforex" target="_blank" class="telegram-link">
+                        <i class="fab fa-telegram"></i> @mistyforex
+                    </a>
+                    <p>Include your Telegram username in the message</p>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AlphaPip Signals</h3>
+                    <p>Professional Forex trading signals with proven results.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Telegram: <a href="https://t.me/mistyforex" target="_blank">@mistyforex</a></p>
+                    <p>Email: support@alphapipsignals.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <p>Risk Disclaimer: Trading Forex carries high risk.</p>
+                    <p>Past performance doesn't guarantee future results.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AlphaPip Forex Signals. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="modal-overlay" id="paymentModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-credit-card"></i> Complete Your Payment</h2>
+                <button class="close-modal" onclick="closePaymentModal()">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="payment-summary">
+                    <h3>Order Summary</h3>
+                    <div class="order-details">
+                        <p><strong>Plan:</strong> <span id="selectedPlan">Bi-Weekly Plan</span></p>
+                        <p><strong>Amount:</strong> <span id="selectedAmount">$25</span> USDT</p>
+                        <p><strong>Duration:</strong> <span id="selectedDuration">14 days</span></p>
+                    </div>
+                </div>
+                
+                <div class="payment-steps">
+                    <h3><i class="fas fa-list-ol"></i> Payment Steps:</h3>
+                    <ol>
+                        <li>Send <strong id="paymentAmount">25</strong> USDT to the address below</li>
+                        <li>Use <strong>ERC-20 network only</strong> (Ethereum)</li>
+                        <li>Wait for transaction confirmation</li>
+                        <li>Send screenshot to our Telegram</li>
+                        <li>Get added to private channel</li>
+                    </ol>
+                </div>
+                
+                <div class="wallet-details">
+                    <h3><i class="fas fa-wallet"></i> Send USDT to:</h3>
+                    <div class="address-display">
+                        <code id="modalWalletAddress">0x28f707ddcae2b3bb6bdb7a3c3791c5cae8b9e8cb</code>
+                        <button class="copy-btn" onclick="copyModalAddress()">
+                            <i class="far fa-copy"></i> Copy Address
+                        </button>
+                    </div>
+                    
+                    <div class="qr-container">
+                        <h4>QR Code Option:</h4>
+                        <div class="qr-placeholder">
+                            <!-- Add your QR code image here -->
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=0x28f707ddcae2b3bb6bdb7a3c3791c5cae8b9e8cb" alt="Wallet QR Code">
+                            <p class="qr-note">Scan to get wallet address</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="final-steps">
+                    <h3><i class="fas fa-paper-plane"></i> Final Step:</h3>
+                    <p>After sending USDT, send the transaction screenshot to:</p>
+                    <a href="https://t.me/mistyforex" target="_blank" class="telegram-btn">
+                        <i class="fab fa-telegram"></i> @mistyforex on Telegram
+                    </a>
+                    <p class="note">Include your Telegram username in the message</p>
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="cancel-btn" onclick="closePaymentModal()">Cancel</button>
+                    <button class="confirm-btn" onclick="paymentCompleted()">I've Sent Payment</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-content success">
+            <div class="modal-header">
+                <h2><i class="fas fa-check-circle"></i> Payment Submitted!</h2>
+            </div>
+            <div class="modal-body">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Thank You!</h3>
+                <p>Your payment details have been recorded.</p>
+                <p>Please send the transaction screenshot to <strong>@mistyforex</strong> on Telegram.</p>
+                <p>You will be added to the private channel within 1-6 hours after verification.</p>
+                
+                <div class="success-actions">
+                    <a href="https://t.me/mistyforex" target="_blank" class="telegram-btn">
+                        <i class="fab fa-telegram"></i> Open Telegram Now
+                    </a>
+                    <button class="close-btn" onclick="closeSuccessModal()">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Address copied to clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlphaPip Forex Signals | Premium Trading Alerts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">AlphaPip Signals</h1>
+            <p class="tagline">Professional Forex Trade Alerts • Real-Time Updates • Expert Analysis</p>
+            
+            <div class="nav">
+                <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+                <a href="#signals"><i class="fas fa-chart-line"></i> Signals</a>
+                <a href="#payment"><i class="fas fa-credit-card"></i> Payment</a>
+                <a href="#contact"><i class="fas fa-phone"></i> Contact</a>
+            </div>
+        </header>
+
+        <div class="hero">
+            <h2>Premium Forex Trading Signals</h2>
+            <p>Join thousands of successful traders using our proven signal system. Get precise entry, stop-loss, and take-profit levels delivered in real-time.</p>
+            <button class="cta-btn" onclick="scrollToSignals()">View Signal Plans <i class="fas fa-arrow-down"></i></button>
+        </div>
+
+        <main id="signals">
+            <h2 class="section-title">Choose Your Plan</h2>
+            <p class="section-subtitle">Select the tier that matches your trading style and goals</p>
+            
+            <div class="plans-container">
+                <!-- Tier 1 -->
+                <div class="vipplan" id="tier1">
+                    <div class="plan-badge">Weekly</div>
+                    <h2>Tier 1: The Scout</h2>
+                    <h3>Weekly Pass</h3>
+                    
+                    <hr>
+                    
+                    <div class="price-tag">
+                        <strong>$15</strong>
+                        <span class="period">per week</span>
+                    </div>
+                    
+                    <p class="plan-desc"><em>7-day access • Low-commitment trial</em></p>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-check-circle"></i> What's Included:</h4>
+                    <ul>
+                        <li>3-5 high-conviction signals per week</li>
+                        <li>Focus on major currency pairs</li>
+                        <li>Basic signal details: Entry, SL, TP</li>
+                        <li>Access to Telegram signal channel</li>
+                    </ul>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-star"></i> Advantage:</h4>
+                    <p><strong>Low Risk & Flexibility:</strong> Perfect for beginners to test our signals.</p>
+                    <p><strong>Prove the Value:</strong> Verify our win rate with real-time alerts.</p>
+                    
+                    <hr>
+                    
+                    <div class="action">
+                        <button class="subscribe-btn" onclick="showPaymentModal('tier1', 15, 'Weekly Pass')">Subscribe Now</button>
+                    </div>
+                </div>
+
+                <!-- Tier 2 -->
+                <div class="vipplan featured" id="tier2">
+                    <div class="plan-badge popular">Most Popular</div>
+                    <h2>Tier 2: The Strategist</h2>
+                    <h3>Bi-Weekly Plan</h3>
+                    
+                    <hr>
+                    
+                    <div class="price-tag">
+                        <strong>$25</strong>
+                        <span class="period">for 2 weeks</span>
+                        <div class="savings">Save 17%</div>
+                    </div>
+                    
+                    <p class="plan-desc"><em>14-day access • Best value for active traders</em></p>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-check-circle"></i> What's Included:</h4>
+                    <ul>
+                        <li><strong>Everything in Tier 1, PLUS:</strong></li>
+                        <li>5-8 signals per week</li>
+                        <li>Minors & commodities coverage</li>
+                        <li><strong>Detailed trade rationale</strong></li>
+                        <li><strong>Priority Support</strong></li>
+                    </ul>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-star"></i> Advantage:</h4>
+                    <p><strong>Optimal Value:</strong> Best cost-per-signal value.</p>
+                    <p><strong>Deeper Insight:</strong> Understand the "why" behind trades.</p>
+                    
+                    <hr>
+                    
+                    <div class="action">
+                        <button class="subscribe-btn featured" onclick="showPaymentModal('tier2', 25, 'Bi-Weekly Plan')">Get Best Value</button>
+                    </div>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="vipplan" id="tier3">
+                    <div class="plan-badge premium">Premium</div>
+                    <h2>Tier 3: The Commander</h2>
+                    <h3>Monthly Mastery</h3>
+                    
+                    <hr>
+                    
+                    <div class="price-tag">
+                        <strong>$40</strong>
+                        <span class="period">per month</span>
+                        <div class="savings">Save 33%</div>
+                    </div>
+                    
+                    <p class="plan-desc"><em>30-day access • Ultimate package</em></p>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-check-circle"></i> What's Included:</h4>
+                    <ul>
+                        <li><strong>Everything in Tier 2, PLUS:</strong></li>
+                        <li>8-12+ signals per week</li>
+                        <li><strong>Full market coverage</strong></li>
+                        <li><strong>Weekly Market Report</strong></li>
+                        <li><strong>Risk Management Guide</strong></li>
+                        <li><strong>Monthly Recap & Analysis</strong></li>
+                    </ul>
+                    
+                    <hr>
+                    
+                    <h4><i class="fas fa-star"></i> Advantage:</h4>
+                    <p><strong>Maximum Savings:</strong> Lowest recurring cost.</p>
+                    <p><strong>Strategic Depth:</strong> Become a strategic trader.</p>
+                    
+                    <hr>
+                    
+                    <div class="action">
+                        <button class="subscribe-btn" onclick="showPaymentModal('tier3', 40, 'Monthly Mastery')">Go Premium</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <section class="payment-info" id="payment">
+            <h2 class="section-title">Payment Information</h2>
+            <div class="payment-card">
+                <h3><i class="fas fa-info-circle"></i> Important Notes:</h3>
+                <ul>
+                    <li>All payments are in USDT (ERC-20 Network)</li>
+                    <li>Send exact amount for your selected tier</li>
+                    <li>After payment, send screenshot to our Telegram</li>
+                    <li>Access granted within 1-6 hours after verification</li>
+                </ul>
+                
+                <div class="wallet-info">
+                    <h3><i class="fas fa-wallet"></i> Our Ethereum Wallet:</h3>
+                    <div class="wallet-address" id="walletAddress">
+                        0x28f707ddcae2b3bb6bdb7a3c3791c5cae8b9e8cb
+                        <button class="copy-btn" onclick="copyWalletAddress()">
+                            <i class="far fa-copy"></i> Copy
+                        </button>
+                    </div>
+                    <p class="network-note">ERC-20 Network Only (Ethereum)</p>
+                </div>
+                
+                <div class="telegram-contact">
+                    <h3><i class="fab fa-telegram"></i> Telegram Contact:</h3>
+                    <p>After payment, send your payment screenshot to:</p>
+                    <a href="https://t.me/mistyforex" target="_blank" class="telegram-link">
+                        <i class="fab fa-telegram"></i> @mistyforex
+                    </a>
+                    <p>Include your Telegram username in the message</p>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AlphaPip Signals</h3>
+                    <p>Professional Forex trading signals with proven results.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Telegram: <a href="https://t.me/mistyforex" target="_blank">@mistyforex</a></p>
+                    <p>Email: support@alphapipsignals.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <p>Risk Disclaimer: Trading Forex carries high risk.</p>
+                    <p>Past performance doesn't guarantee future results.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AlphaPip Forex Signals. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="modal-overlay" id="paymentModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-credit-card"></i> Complete Your Payment</h2>
+                <button class="close-modal" onclick="closePaymentModal()">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="payment-summary">
+                    <h3>Order Summary</h3>
+                    <div class="order-details">
+                        <p><strong>Plan:</strong> <span id="selectedPlan">Bi-Weekly Plan</span></p>
+                        <p><strong>Amount:</strong> <span id="selectedAmount">$25</span> USDT</p>
+                        <p><strong>Duration:</strong> <span id="selectedDuration">14 days</span></p>
+                    </div>
+                </div>
+                
+                <div class="payment-steps">
+                    <h3><i class="fas fa-list-ol"></i> Payment Steps:</h3>
+                    <ol>
+                        <li>Send <strong id="paymentAmount">25</strong> USDT to the address below</li>
+                        <li>Use <strong>ERC-20 network only</strong> (Ethereum)</li>
+                        <li>Wait for transaction confirmation</li>
+                        <li>Send screenshot to our Telegram</li>
+                        <li>Get added to private channel</li>
+                    </ol>
+                </div>
+                
+                <div class="wallet-details">
+                    <h3><i class="fas fa-wallet"></i> Send USDT to:</h3>
+                    <div class="address-display">
+                        <code id="modalWalletAddress">0x28f707ddcae2b3bb6bdb7a3c3791c5cae8b9e8cb</code>
+                        <button class="copy-btn" onclick="copyModalAddress()">
+                            <i class="far fa-copy"></i> Copy Address
+                        </button>
+                    </div>
+                    
+                    <div class="qr-container">
+                        <h4>QR Code Option:</h4>
+                        <div class="qr-placeholder">
+                            <!-- Add your QR code image here -->
+                            <img src="relegram.jpg">
+                            <p class="qr-note">Scan to get wallet address</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="final-steps">
+                    <h3><i class="fas fa-paper-plane"></i> Final Step:</h3>
+                    <p>After sending USDT, send the transaction screenshot to:</p>
+                    <a href="https://t.me/mistyforex" target="_blank" class="telegram-btn">
+                        <i class="fab fa-telegram"></i> @mistyforex on Telegram
+                    </a>
+                    <p class="note">Include your Telegram username in the message</p>
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="cancel-btn" onclick="closePaymentModal()">Cancel</button>
+                    <button class="confirm-btn" onclick="paymentCompleted()">I've Sent Payment</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-content success">
+            <div class="modal-header">
+                <h2><i class="fas fa-check-circle"></i> Payment Submitted!</h2>
+            </div>
+            <div class="modal-body">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Thank You!</h3>
+                <p>Your payment details have been recorded.</p>
+                <p>Please send the transaction screenshot to <strong>@mistyforex</strong> on Telegram.</p>
+                <p>You will be added to the private channel within 1-6 hours after verification.</p>
+                
+                <div class="success-actions">
+                    <a href="https://t.me/mistyforex" target="_blank" class="telegram-btn">
+                        <i class="fab fa-telegram"></i> Open Telegram Now
+                    </a>
+                    <button class="close-btn" onclick="closeSuccessModal()">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Address copied to clipboard!</div>
+
+    <script src="signals.js"></script>
+</body>
+</html>
